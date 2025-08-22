@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Video Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f0f0;
+      padding: 30px;
+    }
+
+    h2 {
+      color: #FF5733;
+    }
+
+    .video-container {
+      position: relative;
+      width: 80%;
+      max-width: 700px;
+      margin: auto;
+      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      height: 0;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h2>Solar System Video</h2>
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/libKVRa01L8" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
